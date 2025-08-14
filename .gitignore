@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Node artifacts (念のため)
+node_modules/
+npm-debug.log*
+
+# Composer (未使用なら無視される)
+vendor/
+composer.lock
+
+# WordPress 環境固有は上位で管理する前提
+*.log

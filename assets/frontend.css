@@ -1,0 +1,44 @@
+/* UK Calendar - Frontend styles */
+.uk-calendar {
+    margin: 1rem 0;
+}
+
+.uk-calendar__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.uk-calendar__item {
+    border: 1px solid #eee;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.uk-calendar__date {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.uk-calendar__sun {
+    color: #d63638;
+}
+
+.uk-calendar__sat {
+    color: #1e73be;
+}
+
+.uk-calendar__slots-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+}
+
+.uk-calendar__slot-empty {
+    color: #666;
+}

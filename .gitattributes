@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Normalize PHP/JS/CSS/MD line endings
+*.php text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.md text eol=lf

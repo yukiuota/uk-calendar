@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a bug
+labels: [bug]
+body:
+  - type: textarea
+    id: desc
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: false
+  - type: input
+    id: wp
+    attributes:
+      label: WordPress version
+  - type: input
+    id: php
+    attributes:
+      label: PHP version

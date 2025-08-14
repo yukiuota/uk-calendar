@@ -1,0 +1,85 @@
+/* 管理画面のカレンダー/スロットUI */
+#uk-calendar-root {
+    font-size: 12px;
+}
+
+/* 日セルに直接付与されるクラスで色分け */
+.flatpickr-day.ukc-weekday-sat:not(.prevMonthDay):not(.nextMonthDay) {
+    color: #1e73be;
+    /* 青 */
+}
+
+.flatpickr-day.ukc-weekday-sun:not(.prevMonthDay):not(.nextMonthDay) {
+    color: #d63638;
+    /* 赤 */
+}
+
+/* 曜日ヘッダの色分けはロケールにより順序が変わるため省略（必要ならJSで動的適用推奨） */
+
+.ukc-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ukc-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.ukc-selected-list {
+    border: 1px solid #ddd;
+    padding: 8px;
+    max-height: 220px;
+    overflow: auto;
+}
+
+.ukc-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 4px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.ukc-row:last-child {
+    border-bottom: none;
+}
+
+.ukc-date {
+    font-weight: 600;
+}
+
+.ukc-slot {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.ukc-slot input[type="time"] {
+    width: 110px;
+}
+
+.ukc-slot button,
+.ukc-actions button {
+    background: #2271b1;
+    color: #fff;
+    border: none;
+    padding: 3px 8px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.ukc-slot button:hover,
+.ukc-actions button:hover {
+    background: #135e96;
+}
+
+.ukc-remove {
+    background: #d63638;
+}
+
+.ukc-remove:hover {
+    background: #b32d2e;
+}
